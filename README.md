@@ -1,4 +1,1 @@
-‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎  ‎‎ ‎‎ ‎‎ [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=B0A08F&center=true&width=435&lines=What+would+you+trade+the+pain+for+%3F;I+%E2%80%98m+not+sure+.)](https://git.io/typing-svg)
-<img width="800" height="562" alt="IMG_1242" src="https://github.com/user-attachments/assets/2d9559ef-36db-48e1-9f28-a7fe94c56675" />
-
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎ ‎‎  ‎‎ ‎ ‎‎ ㅤㅤㅤㅤㅤㅤㅤ[ata](https://tourdust.atabook.org) ✮⋆ [fluffle](https://fluffle.cc/2ourdust) ✮⋆ [straw](https://tourdust.straw.page)
+<img width="1070" height="849" alt="Untitled1075_20261209215840" src="https://github.com/user-attachments/assets/d7461dc3-b509-4989-8f62-80fe9718d402" />
